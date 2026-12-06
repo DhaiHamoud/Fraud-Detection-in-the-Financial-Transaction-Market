@@ -34,7 +34,7 @@ The model stayed stable through 2020 (recall 73–83% every month). The only dro
 For data drift we used PSI, comparing each month with Jan–Sep 2019. All features stayed below 0.1 (stable) except `hours_since_prev` in December (0.234, moderate), which matches the drop above.
 
 ## Repository
-- `notebooks/`: run in order: 01 data, 02 EDA, 03 features, 04 modeling, 05 monitoring
+- `notebooks/`: run in order: 01 cleaning, 02 EDA, 03 features, 04 modeling, 05 monitoring
 - `app/app.py`: Streamlit dashboard
 - `models/`: saved models (needs scikit-learn 1.6.1)
 - `results/`: monthly performance and drift tables used by the dashboard

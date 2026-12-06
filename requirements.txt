@@ -1,5 +1,10 @@
 streamlit
 pandas
-numpy
+numpy==2.4.6
 scikit-learn==1.6.1
 joblib
+pyarrow
+matplotlib
+seaborn
+gdown
+kagglehub

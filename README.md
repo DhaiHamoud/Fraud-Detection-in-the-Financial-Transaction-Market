@@ -3,7 +3,7 @@
 Tuwaiq Club, Data Science track
 
 **Live dashboard:** https://fraud-model-monitoring.streamlit.app/
-**Backup video:** VIDEO_LINK
+
 
 ## The idea
 A fraud model is trained once, but the data keeps changing. We trained a model on 2019 credit card transactions, then checked it month by month on 2020 to see if it still works and if the data changed.
